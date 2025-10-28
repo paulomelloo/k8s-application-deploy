@@ -1,8 +1,9 @@
 <?php
-$servername = "";
+$servername = "mysql-connection";
 $username = "root";
 $password = "Senha123";
 $database = "meubanco";
+$port = 3306;
 
 // Criar conexão
 
